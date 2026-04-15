@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soft Life Reset — Join the Waitlist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2248311');
+</script>
+<!-- End MailerLite Universal -->
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --blush: #F5E6E8;
+    --blush-mid: #E8C8D0;
+    --blush-deep: #C9919F;
+    --plum: #6B3D5E;
+    --plum-soft: #9B6B8A;
+    --plum-pale: #F0E4EC;
+    --sage: #8DA98A;
+    --sage-pale: #EDF2EC;
+    --cream: #FBF7F4;
+    --warm-white: #FDFAF8;
+    --text-dark: #2C1A24;
+    --text-mid: #6B4F60;
+    --text-light: #A08898;
+    --gold: #C9A96E;
+    --gold-light: #F0E4CA;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--cream);
+    color: var(--text-dark);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ── NOISE TEXTURE OVERLAY ── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.4;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem 2rem;
+    background: rgba(251, 247, 244, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201, 145, 159, 0.15);
+  }
+
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    color: var(--plum);
+    text-transform: uppercase;
+  }
+
+  .nav-logo span { color: var(--blush-deep); }
+
+  /* ── HERO ── */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 8rem 1.5rem 5rem;
+    overflow: hidden;
+  }
+
+  .hero-bg-circle {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  .hero-bg-circle.c1 {
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba(232, 200, 208, 0.4) 0%, transparent 70%);
+    top: -200px;
+    right: -200px;
+    animation: float1 12s ease-in-out infinite;
+  }
+
+  .hero-bg-circle.c2 {
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(141, 169, 138, 0.2) 0%, transparent 70%);
+    bottom: -100px;
+    left: -100px;
+    animation: float2 15s ease-in-out infinite;
+  }
+
+  .hero-bg-circle.c3 {
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(201, 169, 110, 0.15) 0%, transparent 70%);
+    top: 50%;
+    left: 10%;
+    animation: float3 18s ease-in-out infinite;
+  }
+
+  @keyframes float1 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-30px,20px)} }
+  @keyframes float2 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(20px,-25px)} }
+  @keyframes float3 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-15px,30px)} }
+
+  .eyebrow {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    animation: fadeUp 0.8s ease both;
+  }
+
+  .eyebrow::before, .eyebrow::after {
+    content: '';
+    display: block;
+    width: 32px;
+    height: 1px;
+    background: var(--gold);
+    opacity: 0.6;
+  }
+
+  .hero-headline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--plum);
+    margin-bottom: 1.5rem;
+    animation: fadeUp 0.8s 0.1s ease both;
+  }
+
+  .hero-headline em {
+    font-style: italic;
+    color: var(--blush-deep);
+  }
+
+  .hero-sub {
+    font-size: 1.1rem;
+    font-weight: 300;
+    color: var(--text-mid);
+    max-width: 520px;
+    margin: 0 auto 0.75rem;
+    animation: fadeUp 0.8s 0.2s ease both;
+  }
+
+  .hero-coming {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    font-style: italic;
+    color: var(--plum-soft);
+    margin-bottom: 3rem;
+    animation: fadeUp 0.8s 0.3s ease both;
+  }
+
+  .hero-form-wrap {
+    width: 100%;
+    max-width: 480px;
+    animation: fadeUp 0.8s 0.4s ease both;
+  }
+
+  .form-group {
+    display: flex;
+    background: white;
+    border: 1.5px solid var(--blush-mid);
+    border-radius: 60px;
+    overflow: hidden;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    box-shadow: 0 4px 30px rgba(107, 61, 94, 0.08);
+  }
+
+  .form-group:focus-within {
+    border-color: var(--plum-soft);
+    box-shadow: 0 6px 40px rgba(107, 61, 94, 0.15);
+  }
+
+  .form-group input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 1rem 1.5rem;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    background: transparent;
+  }
+
+  .form-group input::placeholder { color: var(--text-light); }
+
+  .btn-primary {
+    background: var(--plum);
+    color: white;
+    border: none;
+    padding: 0.9rem 1.8rem;
+    border-radius: 60px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    white-space: nowrap;
+    margin: 4px;
+  }
+
+  .btn-primary:hover { background: var(--plum-soft); transform: scale(1.02); }
+  .btn-primary:active { transform: scale(0.98); }
+
+  .form-note {
+    margin-top: 0.9rem;
+    font-size: 0.78rem;
+    color: var(--text-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+  }
+
+  .form-note::before { content: '✦'; font-size: 0.65rem; color: var(--gold); }
+
+  .success-msg {
+    display: none;
+    padding: 1rem 2rem;
+    background: var(--sage-pale);
+    border: 1px solid var(--sage);
+    border-radius: 16px;
+    color: #3D6B3A;
+    font-size: 0.95rem;
+    animation: fadeUp 0.5s ease both;
+  }
+
+  /* ── DIVIDER ── */
+  .divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0 2rem;
+    margin: 0 auto;
+    max-width: 800px;
+  }
+
+  .divider-line { flex: 1; height: 1px; background: var(--blush-mid); }
+  .divider-icon {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--blush-deep);
+    font-size: 1.2rem;
+    letter-spacing: 0.3em;
+  }
+
+  /* ── SECTIONS ── */
+  section { position: relative; z-index: 1; }
+
+  .pain-section {
+    background: var(--plum);
+    padding: 6rem 1.5rem;
+    text-align: center;
+  }
+
+  .pain-section .label {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--blush-mid);
+    margin-bottom: 1.5rem;
+  }
+
+  .pain-section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 300;
+    color: white;
+    line-height: 1.25;
+    max-width: 700px;
+    margin: 0 auto 1.5rem;
+  }
+
+  .pain-section h2 em { font-style: italic; color: var(--blush-mid); }
+
+  .pain-section p {
+    color: rgba(255,255,255,0.7);
+    max-width: 560px;
+    margin: 0 auto 3.5rem;
+    font-size: 1.05rem;
+    font-weight: 300;
+  }
+
+  .pain-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .pain-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 1.75rem 1.5rem;
+    text-align: left;
+    transition: background 0.3s;
+  }
+
+  .pain-card:hover { background: rgba(255,255,255,0.1); }
+
+  .pain-card .symbol {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    color: var(--blush-mid);
+    margin-bottom: 0.75rem;
+    display: block;
+  }
+
+  .pain-card p {
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.75);
+    margin: 0;
+    font-weight: 300;
+  }
+
+  /* ── SOLUTION ── */
+  .solution-section {
+    padding: 7rem 1.5rem;
+    background: var(--warm-white);
+    text-align: center;
+  }
+
+  .section-eyebrow {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1rem;
+  }
+
+  .section-headline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4.5vw, 3.2rem);
+    font-weight: 300;
+    color: var(--plum);
+    line-height: 1.2;
+    max-width: 680px;
+    margin: 0 auto 1.25rem;
+  }
+
+  .section-headline em { font-style: italic; color: var(--blush-deep); }
+
+  .section-body {
+    color: var(--text-mid);
+    max-width: 540px;
+    margin: 0 auto 4rem;
+    font-size: 1.05rem;
+    font-weight: 300;
+  }
+
+  /* ── FEATURES ── */
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .feature-card {
+    background: white;
+    border: 1px solid var(--blush);
+    border-radius: 24px;
+    padding: 2.25rem 2rem;
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .feature-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--blush-deep), var(--plum-soft));
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .feature-card:hover { transform: translateY(-6px); box-shadow: 0 20px 60px rgba(107,61,94,0.1); }
+  .feature-card:hover::before { opacity: 1; }
+
+  .feature-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    font-weight: 300;
+    color: var(--blush);
+    line-height: 1;
+    margin-bottom: 1rem;
+  }
+
+  .feature-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    font-weight: 500;
+    color: var(--plum);
+    margin-bottom: 0.6rem;
+  }
+
+  .feature-card p {
+    font-size: 0.9rem;
+    color: var(--text-mid);
+    font-weight: 300;
+    line-height: 1.65;
+  }
+
+  /* ── APP PREVIEW ── */
+  .app-section {
+    padding: 7rem 1.5rem;
+    background: var(--plum-pale);
+  }
+
+  .app-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+
+  @media (max-width: 700px) { .app-inner { grid-template-columns: 1fr; gap: 3rem; } }
+
+  .app-text {}
+
+  .app-text .section-eyebrow { text-align: left; }
+  .app-text .section-headline { text-align: left; margin-left: 0; }
+  .app-text .section-body { text-align: left; margin-left: 0; }
+
+  .app-features {
+    list-style: none;
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .app-features li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    font-size: 0.92rem;
+    color: var(--text-mid);
+    font-weight: 300;
+  }
+
+  .app-features li::before {
+    content: '✦';
+    color: var(--gold);
+    font-size: 0.65rem;
+    margin-top: 0.3rem;
+    flex-shrink: 0;
+  }
+
+  .phone-mockup {
+    background: white;
+    border-radius: 36px;
+    padding: 1.5rem;
+    box-shadow: 0 40px 100px rgba(107,61,94,0.2);
+    border: 1px solid var(--blush);
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .phone-notch {
+    width: 100px;
+    height: 8px;
+    background: var(--blush);
+    border-radius: 10px;
+    margin: 0 auto 1.5rem;
+  }
+
+  .phone-screen { display: flex; flex-direction: column; gap: 0.75rem; }
+
+  .phone-row {
+    background: var(--cream);
+    border-radius: 12px;
+    padding: 0.85rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .phone-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: var(--plum-pale);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+  }
+
+  .phone-text-block { flex: 1; }
+
+  .phone-label {
+    font-size: 0.72rem;
+    color: var(--text-light);
+    display: block;
+    margin-bottom: 0.15rem;
+  }
+
+  .phone-value {
+    font-size: 0.88rem;
+    color: var(--plum);
+    font-weight: 500;
+  }
+
+  .phone-streak {
+    background: linear-gradient(135deg, var(--plum), var(--blush-deep));
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+    color: white;
+  }
+
+  .phone-streak .big { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 300; }
+  .phone-streak .small { font-size: 0.75rem; opacity: 0.8; letter-spacing: 0.05em; }
+
+  /* ── TESTIMONIAL / QUOTE ── */
+  .quote-section {
+    padding: 6rem 1.5rem;
+    background: var(--cream);
+    text-align: center;
+  }
+
+  .quote-card {
+    max-width: 680px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 28px;
+    padding: 3.5rem 3rem;
+    border: 1px solid var(--blush);
+    position: relative;
+  }
+
+  .quote-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 8rem;
+    color: var(--blush);
+    line-height: 0.5;
+    position: absolute;
+    top: 2rem;
+    left: 2.5rem;
+    user-select: none;
+  }
+
+  .quote-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    font-weight: 300;
+    font-style: italic;
+    color: var(--plum);
+    line-height: 1.5;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 1.5rem;
+  }
+
+  .quote-attr {
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-light);
+  }
+
+  /* ── WHAT'S INSIDE ── */
+  .inside-section {
+    padding: 7rem 1.5rem;
+    background: white;
+    text-align: center;
+  }
+
+  .inside-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.25rem;
+    max-width: 880px;
+    margin: 0 auto;
+  }
+
+  .inside-card {
+    border: 1px solid var(--blush);
+    border-radius: 20px;
+    padding: 2rem 1.5rem;
+    transition: background 0.3s, transform 0.3s;
+  }
+
+  .inside-card:hover { background: var(--plum-pale); transform: translateY(-4px); }
+
+  .inside-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+  }
+
+  .inside-card h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--plum);
+    margin-bottom: 0.4rem;
+  }
+
+  .inside-card p {
+    font-size: 0.82rem;
+    color: var(--text-mid);
+    font-weight: 300;
+    line-height: 1.55;
+  }
+
+  /* ── URGENCY / CTA ── */
+  .cta-section {
+    padding: 7rem 1.5rem;
+    background: var(--plum);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-section::before {
+    content: '';
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(232, 200, 208, 0.12) 0%, transparent 70%);
+    top: -200px;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+  }
+
+  .cta-section .label {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.25rem;
+  }
+
+  .cta-section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    font-weight: 300;
+    color: white;
+    line-height: 1.2;
+    max-width: 640px;
+    margin: 0 auto 1.25rem;
+  }
+
+  .cta-section h2 em { font-style: italic; color: var(--blush-mid); }
+
+  .cta-section p {
+    color: rgba(255,255,255,0.65);
+    max-width: 480px;
+    margin: 0 auto 3rem;
+    font-size: 1rem;
+    font-weight: 300;
+  }
+
+  .cta-form-wrap {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .cta-input-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    margin-bottom: 1rem;
+  }
+
+  .cta-input {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    border-radius: 60px;
+    border: 1.5px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.1);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    color: white;
+    outline: none;
+    transition: border-color 0.3s, background 0.3s;
+    backdrop-filter: blur(4px);
+  }
+
+  .cta-input::placeholder { color: rgba(255,255,255,0.45); }
+  .cta-input:focus { border-color: rgba(255,255,255,0.5); background: rgba(255,255,255,0.15); }
+
+  .btn-light {
+    width: 100%;
+    background: white;
+    color: var(--plum);
+    border: none;
+    padding: 1.05rem 2rem;
+    border-radius: 60px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.92rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  }
+
+  .btn-light:hover { background: var(--blush); transform: translateY(-2px); box-shadow: 0 14px 40px rgba(0,0,0,0.25); }
+  .btn-light:active { transform: scale(0.98); }
+
+  .cta-note {
+    margin-top: 1rem;
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--text-dark);
+    color: rgba(255,255,255,0.45);
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    font-size: 0.82rem;
+    letter-spacing: 0.05em;
+  }
+
+  footer .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.7);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ── SOCIAL PROOF TICKER ── */
+  .ticker {
+    background: var(--gold-light);
+    padding: 0.85rem 0;
+    overflow: hidden;
+    border-top: 1px solid var(--gold);
+    border-bottom: 1px solid var(--gold);
+  }
+
+  .ticker-inner {
+    display: flex;
+    gap: 4rem;
+    animation: ticker 20s linear infinite;
+    white-space: nowrap;
+  }
+
+  .ticker-item {
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--plum);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex-shrink: 0;
+  }
+
+  .ticker-item::before { content: '✦'; color: var(--gold); font-size: 0.6rem; }
+
+  @keyframes ticker {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  /* ── MOBILE ── */
+  @media (max-width: 600px) {
+    .hero { padding: 7rem 1.25rem 4rem; }
+    .form-group { flex-direction: column; border-radius: 20px; }
+    .btn-primary { border-radius: 14px; margin: 0; padding: 0.9rem; }
+    .quote-card { padding: 2.5rem 1.75rem; }
+    .quote-mark { font-size: 5rem; }
+    .pain-cards { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Soft Life Reset <span>✦</span> Co</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-circle c1"></div>
+  <div class="hero-bg-circle c2"></div>
+  <div class="hero-bg-circle c3"></div>
+
+  <div class="eyebrow">Coming Soon — Join the Waitlist</div>
+
+  <h1 class="hero-headline">
+    Your whole life,<br>
+    <em>reset softly.</em>
+  </h1>
+
+  <p class="hero-sub">
+    The Soft Life Reset System & App — a calm, beautiful space to reorganise your life, rebuild your habits, and finally feel like yourself again.
+  </p>
+
+  <p class="hero-coming">Be the first to know when doors open 💜</p>
+
+  <div class="hero-form-wrap">
+    <div class="form-group" id="heroForm">
+      <input type="email" id="heroEmail" placeholder="Enter your email address..." autocomplete="email">
+      <button class="btn-primary" onclick="submitHero()">Secure My Spot</button>
+    </div>
+    <div class="success-msg" id="heroSuccess">
+      You're on the list, lovely! 💜 We'll be in touch as soon as doors open.
+    </div>
+    <p class="form-note">No spam. Ever. Just an exclusive first look when we launch.</p>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-inner" id="ticker">
+    <span class="ticker-item">Soft Life Planner</span>
+    <span class="ticker-item">Daily Check-In Journal</span>
+    <span class="ticker-item">Habit Tracker</span>
+    <span class="ticker-item">Weekly Routine Builder</span>
+    <span class="ticker-item">Life Organisation System</span>
+    <span class="ticker-item">Morning & Evening Rituals</span>
+    <span class="ticker-item">App + Digital System</span>
+    <span class="ticker-item">Soft Life Planner</span>
+    <span class="ticker-item">Daily Check-In Journal</span>
+    <span class="ticker-item">Habit Tracker</span>
+    <span class="ticker-item">Weekly Routine Builder</span>
+    <span class="ticker-item">Life Organisation System</span>
+    <span class="ticker-item">Morning & Evening Rituals</span>
+    <span class="ticker-item">App + Digital System</span>
+  </div>
+</div>
+
+<!-- PAIN SECTION -->
+<section class="pain-section">
+  <p class="label reveal">Sound familiar?</p>
+  <h2 class="reveal">You're doing everything — <em>and still feel behind.</em></h2>
+  <p class="reveal">You have the Pinterest boards, the journal half-filled, the apps you downloaded and forgot. But somehow life still feels scattered and overwhelming.</p>
+
+  <div class="pain-cards">
+    <div class="pain-card reveal">
+      <span class="symbol">○</span>
+      <p>You go to sleep with a full mental to-do list spinning on repeat and wake up exhausted before the day even starts.</p>
+    </div>
+    <div class="pain-card reveal">
+      <span class="symbol">○</span>
+      <p>You've tried planners, apps, habit trackers — none of them stick because they feel like chores, not care.</p>
+    </div>
+    <div class="pain-card reveal">
+      <span class="symbol">○</span>
+      <p>You know what kind of life you want. Calm. Organised. Intentional. You just can't seem to get there from here.</p>
+    </div>
+    <div class="pain-card reveal">
+      <span class="symbol">○</span>
+      <p>Self-care feels like another thing on your list — not the softness and ease it's supposed to be.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="solution-section">
+  <p class="section-eyebrow reveal">Introducing</p>
+  <h2 class="section-headline reveal">
+    The Soft Life Reset System &amp; App
+  </h2>
+  <p class="section-body reveal">
+    A complete, gentle framework — now in a beautiful app — designed for overwhelmed women who are ready to reorganise, reset, and rebuild their life <em>without</em> the pressure, guilt, or perfect morning routine.
+  </p>
+
+  <div class="features-grid">
+    <div class="feature-card reveal">
+      <div class="feature-num">01</div>
+      <h3>Everything in one place</h3>
+      <p>No more switching between five apps. Your planner, journal, habit tracker, routines, and life audit — all inside one calm, beautiful space.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-num">02</div>
+      <h3>Built around your energy</h3>
+      <p>No rigid schedules. The system works with how you actually feel — gentle on hard days, structured when you need it.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-num">03</div>
+      <h3>Progress, not perfection</h3>
+      <p>Track your habits with compassion. Miss a day? The system doesn't punish you — it just helps you begin again, softly.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-num">04</div>
+      <h3>Your life vision, alive</h3>
+      <p>Map your values, goals, and dream life. Then build daily habits that actually connect to the woman you're becoming.</p>
+    </div>
+  </div>
+</section>
+
+<!-- APP PREVIEW -->
+<section class="app-section">
+  <div class="app-inner">
+    <div class="app-text">
+      <p class="section-eyebrow">The App</p>
+      <h2 class="section-headline reveal">Your daily sanctuary — in your pocket</h2>
+      <p class="section-body reveal">We're building more than a planner. The Soft Life Reset app is your whole life companion — beautiful, intuitive, and designed to feel like a hug, not a hustle.</p>
+
+      <ul class="app-features reveal">
+        <li>Daily emotional check-in to start your day with intention</li>
+        <li>Habit tracking with weekly reflections &amp; streak rewards</li>
+        <li>Guided journal prompts that help you actually process, not just write</li>
+        <li>Customisable morning &amp; evening routine builder</li>
+        <li>Full life planner — values, vision, monthly goals</li>
+        <li>Sunday reset flow to close your week with care</li>
+        <li>Life organisation system across all 6 areas of your life</li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="phone-mockup reveal">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="phone-streak">
+            <div class="big">🔥 12</div>
+            <div class="small">Day streak — keep going, lovely</div>
+          </div>
+          <div class="phone-row">
+            <div class="phone-icon">🌸</div>
+            <div class="phone-text-block">
+              <span class="phone-label">Today's check-in</span>
+              <span class="phone-value">Feeling calm &amp; grateful</span>
+            </div>
+          </div>
+          <div class="phone-row">
+            <div class="phone-icon">✨</div>
+            <div class="phone-text-block">
+              <span class="phone-label">This week's habits</span>
+              <span class="phone-value">83% complete</span>
+            </div>
+          </div>
+          <div class="phone-row">
+            <div class="phone-icon">📝</div>
+            <div class="phone-text-block">
+              <span class="phone-label">Journal prompt</span>
+              <span class="phone-value">What do I need today?</span>
+            </div>
+          </div>
+          <div class="phone-row">
+            <div class="phone-icon">🌅</div>
+            <div class="phone-text-block">
+              <span class="phone-label">Morning routine</span>
+              <span class="phone-value">3 of 5 rituals done</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote-section">
+  <div class="quote-card reveal">
+    <div class="quote-mark">"</div>
+    <p class="quote-text">
+      Structure that feels like a hug, not a task list. A system built for the woman who is done with hustle culture — and ready to build something beautiful, softly.
+    </p>
+    <p class="quote-attr">✦ &nbsp; The Soft Life Reset Philosophy</p>
+  </div>
+</section>
+
+<!-- WHAT'S INSIDE -->
+<section class="inside-section">
+  <p class="section-eyebrow reveal">What's inside the system</p>
+  <h2 class="section-headline reveal">Six tools. <em>One complete reset.</em></h2>
+  <p class="section-body reveal">
+    The full digital system you'll get on launch — everything you need to gently reorganise every area of your life.
+  </p>
+
+  <div class="inside-grid">
+    <div class="inside-card reveal">
+      <div class="inside-number">01 ✦</div>
+      <h4>Soft Life Planner</h4>
+      <p>Map your values, vision, word of the season, and monthly goals.</p>
+    </div>
+    <div class="inside-card reveal">
+      <div class="inside-number">02 ✦</div>
+      <h4>Weekly Routine Builder</h4>
+      <p>Design a gentle, flexible week that flows with your energy — not against it.</p>
+    </div>
+    <div class="inside-card reveal">
+      <div class="inside-number">03 ✦</div>
+      <h4>Habit Tracker</h4>
+      <p>Build habits with compassion. Celebrate progress, never punish imperfection.</p>
+    </div>
+    <div class="inside-card reveal">
+      <div class="inside-number">04 ✦</div>
+      <h4>Emotional Journal</h4>
+      <p>Daily check-ins and deep-dive prompts to help you process and reconnect.</p>
+    </div>
+    <div class="inside-card reveal">
+      <div class="inside-number">05 ✦</div>
+      <h4>Routine Guides</h4>
+      <p>Morning and evening ritual menus to anchor your days with intention.</p>
+    </div>
+    <div class="inside-card reveal">
+      <div class="inside-number">06 ✦</div>
+      <h4>Life Organisation</h4>
+      <p>Audit, declutter, and organise every area of your life — calmly and at your own pace.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-section" id="waitlist">
+  <p class="label reveal">Join the waitlist</p>
+  <h2 class="reveal">Be first. Be <em>ready.</em></h2>
+  <p class="reveal">
+    Waitlist members get early access, an exclusive launch discount, and a first look at the app before it's open to everyone. Don't miss it.
+  </p>
+
+  <div class="cta-form-wrap reveal">
+    <div class="cta-input-row" id="ctaFields">
+      <input type="text" class="cta-input" id="ctaName" placeholder="Your first name..." autocomplete="given-name">
+      <input type="email" class="cta-input" id="ctaEmail" placeholder="Your email address..." autocomplete="email">
+    </div>
+    <button class="btn-light" onclick="submitCta()">Yes — Add Me to the Waitlist 💜</button>
+    <p class="cta-note">✦ &nbsp; No spam, no sharing. Just your exclusive first look.</p>
+    <div class="success-msg" id="ctaSuccess" style="margin-top:1.25rem; background:rgba(255,255,255,0.12); border-color:rgba(255,255,255,0.25); color:white;">
+      You're on the list, lovely! 💜 We'll be in touch the moment doors open. Get excited — something beautiful is coming.
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Soft Life Reset ✦ Co</div>
+  <p>softlifereset.co &nbsp;·&nbsp; Making space for a softer life 💜</p>
+</footer>
+
+<!--
+  MailerLite hidden embedded form (Q4OrOd).
+  This invisible form is used to submit data into MailerLite.
+  Our custom branded inputs collect the values, then we copy
+  them into MailerLite's hidden form and trigger its submit —
+  so MailerLite handles everything, no API token needed.
+-->
+<div style="display:none !important; position:absolute; pointer-events:none;" aria-hidden="true">
+  <div class="ml-embedded" data-form="Q4OrOd"></div>
+</div>
+
+<script>
+  // ── Scroll reveal ──
+  const reveals = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 60);
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(el => io.observe(el));
+
+  // ── Submit to MailerLite via the hidden embedded form ──
+  // Waits for MailerLite's JS to render the hidden form, then
+  // fills in the email/name fields and triggers the submit button.
+  function submitToMailerLite(email, name, onSuccess, onError) {
+    let attempts = 0;
+    const maxAttempts = 20; // wait up to ~2 seconds for ML to render
+
+    const trySubmit = () => {
+      const mlForm = document.querySelector('.ml-embedded form');
+      if (!mlForm) {
+        attempts++;
+        if (attempts < maxAttempts) {
+          setTimeout(trySubmit, 100);
+        } else {
+          // MailerLite form didn't render — still show success to user
+          console.warn('MailerLite form not found. Check the form snippet.');
+          onSuccess();
+        }
+        return;
+      }
+
+      // Fill email field
+      const emailField = mlForm.querySelector('input[type="email"]');
+      if (emailField) {
+        emailField.value = email;
+        emailField.dispatchEvent(new Event('input', { bubbles: true }));
+        emailField.dispatchEvent(new Event('change', { bubbles: true }));
+      }
+
+      // Fill name field if it exists
+      if (name) {
+        const nameField = mlForm.querySelector('input[type="text"], input[name*="name"], input[name*="Name"]');
+        if (nameField) {
+          nameField.value = name;
+          nameField.dispatchEvent(new Event('input', { bubbles: true }));
+          nameField.dispatchEvent(new Event('change', { bubbles: true }));
+        }
+      }
+
+      // Click MailerLite's own submit button
+      const mlBtn = mlForm.querySelector('button[type="submit"], input[type="submit"]');
+      if (mlBtn) {
+        mlBtn.click();
+        // Listen for MailerLite's success state
+        const successCheck = setInterval(() => {
+          const successEl = document.querySelector('.ml-embedded .ml-form-successContent, .ml-embedded .ml-form-successBody');
+          if (successEl) {
+            clearInterval(successCheck);
+            onSuccess();
+          }
+        }, 200);
+        // Fallback — show success after 3s regardless
+        setTimeout(() => {
+          clearInterval(successCheck);
+          onSuccess();
+        }, 3000);
+      } else {
+        onSuccess(); // fallback
+      }
+    };
+
+    trySubmit();
+  }
+
+  // ── Hero form ──
+  function submitHero() {
+    const emailEl = document.getElementById('heroEmail');
+    const email = emailEl.value.trim();
+    if (!email || !email.includes('@')) {
+      emailEl.style.border = '2px solid #C9919F';
+      emailEl.placeholder = 'Please enter a valid email...';
+      return;
+    }
+    const btn = document.querySelector('#heroForm .btn-primary');
+    btn.textContent = 'Adding you...';
+    btn.disabled = true;
+
+    submitToMailerLite(email, '', () => {
+      document.getElementById('heroForm').style.display = 'none';
+      document.getElementById('heroSuccess').style.display = 'block';
+    });
+  }
+
+  // ── CTA form ──
+  function submitCta() {
+    const nameEl = document.getElementById('ctaName');
+    const emailEl = document.getElementById('ctaEmail');
+    const email = emailEl.value.trim();
+    const name = nameEl.value.trim();
+    if (!email || !email.includes('@')) {
+      emailEl.style.borderColor = 'rgba(255,100,100,0.5)';
+      emailEl.placeholder = 'Please enter a valid email...';
+      return;
+    }
+    const btn = document.querySelector('.btn-light');
+    btn.textContent = 'Adding you to the list...';
+    btn.disabled = true;
+
+    submitToMailerLite(email, name, () => {
+      document.getElementById('ctaFields').style.display = 'none';
+      btn.style.display = 'none';
+      document.getElementById('ctaSuccess').style.display = 'block';
+    });
+  }
+
+  // ── Enter key on hero input ──
+  document.getElementById('heroEmail').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') submitHero();
+  });
+</script>
+</body>
+</html>
